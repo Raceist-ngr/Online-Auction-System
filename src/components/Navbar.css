@@ -1,0 +1,75 @@
+.navbar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(13,13,15,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  height: 64px;
+}
+.navbar-inner {
+  display: flex; align-items: center;
+  gap: 32px; height: 100%;
+}
+.navbar-logo {
+  display: flex; align-items: center; gap: 10px;
+  text-decoration: none; flex-shrink: 0;
+}
+.logo-icon {
+  font-size: 1.5rem; color: var(--gold);
+  filter: drop-shadow(0 0 8px var(--gold));
+}
+.logo-text {
+  font-family: var(--font-display); font-size: 1.35rem;
+  color: var(--text); letter-spacing: -0.01em;
+}
+.navbar-links {
+  display: flex; align-items: center; gap: 4px; flex: 1;
+}
+.nav-link {
+  padding: 6px 14px; border-radius: var(--radius);
+  color: var(--text-muted); font-size: 0.9rem;
+  font-weight: 500; transition: all 0.2s;
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--text); background: var(--bg-hover);
+}
+.nav-link.active { color: var(--gold); }
+
+.navbar-right { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+
+.ws-indicator {
+  display: flex; align-items: center; gap: 6px;
+  padding: 4px 10px; border-radius: 20px;
+  border: 1px solid var(--border); background: var(--bg-elevated);
+}
+.ws-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--text-dim); flex-shrink: 0;
+}
+.ws-dot.live {
+  background: var(--green);
+  box-shadow: 0 0 6px var(--green);
+  animation: pulse 2s infinite;
+}
+.ws-label { font-size: 0.75rem; color: var(--text-muted); }
+
+.user-menu { display: flex; align-items: center; gap: 10px; }
+.user-info  { display: flex; align-items: center; gap: 8px; }
+.user-avatar {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-dim), var(--gold));
+  color: #0d0d0f; font-weight: 700; font-size: 0.85rem;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.user-name { font-size: 0.88rem; font-weight: 500; color: var(--text); }
+.user-role {
+  font-size: 0.7rem; color: var(--gold); background: var(--gold-glow);
+  border: 1px solid rgba(201,168,76,0.2); padding: 1px 7px; border-radius: 10px;
+  text-transform: uppercase; letter-spacing: 0.05em;
+}
+.auth-buttons { display: flex; gap: 8px; }
+
+@media (max-width: 640px) {
+  .ws-label, .user-name, .user-role { display: none; }
+  .navbar-links .nav-link:not(.active) { display: none; }
+}

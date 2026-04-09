@@ -1,0 +1,91 @@
+.ad-breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.82rem; color: var(--text-dim);
+  margin-bottom: 24px;
+}
+.ad-breadcrumb a { color: var(--text-muted); }
+.ad-breadcrumb a:hover { color: var(--gold); }
+.ad-breadcrumb span:last-child { color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 300px; }
+
+.ad-layout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Image */
+.ad-image-box { position: relative; border-radius: var(--radius-lg); overflow: hidden; background: var(--bg-card); border: 1px solid var(--border); }
+.ad-image { width: 100%; max-height: 420px; object-fit: cover; display: block; }
+.ad-image-placeholder {
+  height: 280px; display: flex; align-items: center; justify-content: center;
+  font-size: 5rem; color: var(--text-dim);
+  background: linear-gradient(135deg, var(--bg-elevated), var(--bg-hover));
+}
+.ad-image-badges { position: absolute; top: 14px; left: 14px; display: flex; gap: 8px; }
+
+/* Info */
+.ad-title { font-size: clamp(1.3rem, 2.5vw, 1.8rem); margin-bottom: 12px; }
+.ad-desc  { color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; }
+.ad-meta-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.ad-meta-item { display: flex; flex-direction: column; gap: 4px; }
+.ad-meta-label { font-size: 0.7rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.06em; }
+.ad-meta-val   { font-size: 0.9rem; color: var(--text); }
+
+/* Sidebar */
+.ad-sidebar { display: flex; flex-direction: column; gap: 16px; position: sticky; top: 80px; }
+
+/* Price card */
+.ad-price-card { border-color: var(--border); }
+.ad-price-card .card-body { display: flex; flex-direction: column; gap: 12px; }
+.ad-price-label { font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; }
+.ad-price {
+  font-family: var(--font-display); font-size: 2.2rem; color: var(--gold);
+  line-height: 1; transition: all 0.3s;
+}
+.price-flash .ad-price {
+  color: var(--gold-light);
+  text-shadow: 0 0 20px rgba(201,168,76,0.6);
+}
+.price-flash { border-color: var(--gold) !important; box-shadow: var(--shadow-gold) !important; }
+
+.ad-highest-bidder { display: flex; align-items: center; gap: 10px; }
+.hb-dot {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--gold-dim); color: var(--gold-light);
+  font-size: 0.85rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.hb-name { font-size: 0.88rem; font-weight: 500; color: var(--text); }
+.hb-sub  { font-size: 0.72rem; color: var(--text-muted); }
+
+/* Timer */
+.ad-timer-box .timer { width: 100%; }
+
+/* Winner card */
+.ad-winner-card {
+  background: linear-gradient(135deg, rgba(201,168,76,0.08), rgba(201,168,76,0.03));
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: var(--radius-lg); padding: 24px;
+  display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;
+}
+.winner-trophy { font-size: 2.5rem; }
+.winner-label  { font-size: 0.72rem; color: var(--gold-dim); text-transform: uppercase; letter-spacing: 0.08em; }
+.winner-name   { font-family: var(--font-display); font-size: 1.3rem; color: var(--text); }
+.winner-amount { font-family: var(--font-display); font-size: 1.6rem; color: var(--gold); }
+
+/* Login prompt */
+.ad-login-prompt {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 20px; text-align: center;
+}
+.ad-login-prompt p { color: var(--text-muted); font-size: 0.88rem; }
+
+@media (max-width: 900px) {
+  .ad-layout { grid-template-columns: 1fr; }
+  .ad-sidebar { position: static; }
+  .ad-meta-grid { grid-template-columns: 1fr; }
+}

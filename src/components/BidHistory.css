@@ -1,0 +1,68 @@
+.bid-history {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.bh-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px;
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border);
+}
+.bh-title { font-family: var(--font-display); font-size: 1rem; color: var(--text); }
+.bh-count {
+  font-size: 0.75rem; color: var(--text-muted);
+  background: var(--bg-hover); padding: 2px 8px; border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.bh-empty {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 8px; padding: 40px 20px; color: var(--text-muted);
+  font-size: 0.88rem;
+}
+.bh-empty span { font-size: 2rem; }
+
+.bh-list {
+  max-height: 380px; overflow-y: auto;
+}
+
+.bh-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+  animation: fadeIn 0.25s ease both;
+}
+.bh-item:last-child { border-bottom: none; }
+.bh-item:hover { background: var(--bg-elevated); }
+.bh-item.top { background: rgba(201,168,76,0.04); }
+.bh-item.mine { background: var(--blue-dim); }
+
+.bh-avatar {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--bg-elevated); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.8rem; font-weight: 600; color: var(--text-muted);
+  flex-shrink: 0;
+}
+.bh-item.top .bh-avatar    { background: var(--gold-dim); color: var(--gold-light); border-color: var(--gold-dim); }
+.bh-item.mine .bh-avatar   { background: var(--blue-dim); color: var(--blue); border-color: rgba(74,144,217,0.3); }
+
+.bh-info { flex: 1; min-width: 0; }
+.bh-name-row { display: flex; align-items: center; gap: 6px; }
+.bh-name { font-size: 0.85rem; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bh-leading {
+  font-size: 0.65rem; color: var(--gold); background: var(--gold-glow);
+  border: 1px solid rgba(201,168,76,0.25); padding: 1px 6px; border-radius: 8px;
+  text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap;
+}
+.bh-time { font-size: 0.72rem; color: var(--text-dim); }
+
+.bh-amount {
+  font-family: var(--font-display); font-size: 1rem; color: var(--gold);
+  white-space: nowrap; flex-shrink: 0;
+}
+.bh-item.top .bh-amount { font-size: 1.1rem; }

@@ -1,0 +1,46 @@
+.bid-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.bp-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px;
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border);
+}
+.bp-title { font-family: var(--font-display); font-size: 1rem; color: var(--text); }
+.bp-current { font-size: 0.82rem; color: var(--text-muted); }
+.bp-current strong { color: var(--gold); }
+
+.tabs { padding: 0 20px; border-bottom: 1px solid var(--border); margin-bottom: 0; }
+
+.bp-manual,
+.bp-auto {
+  padding: 20px;
+  display: flex; flex-direction: column; gap: 12px;
+}
+
+.bp-quick-amounts {
+  display: flex; gap: 6px; flex-wrap: wrap;
+}
+
+.auto-bid-active-banner {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--gold-glow);
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: 0.85rem; color: var(--gold);
+}
+
+.auto-bid-info {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  font-size: 0.82rem; color: var(--text-muted);
+}
+.auto-bid-info strong { color: var(--text); }
